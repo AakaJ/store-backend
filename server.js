@@ -12,6 +12,9 @@ app.use(cors({
   credentials: true
 }));
 
+const PORT = process.env.PORT || 5000;
+
+
 app.get("/products", async (req, res) => {
     const products = await fetchProducts();
     res.json({products: products});
